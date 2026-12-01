@@ -38,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - run: uv build --out-dir "$GITHUB_WORKSPACE/clean"
         working-directory: tests/fixtures/gates_demo
       - name: Build again with a key in a source file, for the leak-allow cases
@@ -171,7 +171,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - name: Run the step for each ref
         shell: uv run --no-project --with pyyaml python {0}
         run: |
