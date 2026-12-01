@@ -48,7 +48,7 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       # A caller whose dependencies live in a private repository passes a read-only token with
       # `secrets: inherit`; without one (forks, public callers) git is left as it is.
       - name: Private dependencies
@@ -79,7 +79,7 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       # A caller whose dependencies live in a private repository passes a read-only token with
       # `secrets: inherit`; without one (forks, public callers) git is left as it is.
       - name: Private dependencies
